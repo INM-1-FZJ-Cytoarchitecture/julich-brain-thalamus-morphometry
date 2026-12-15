@@ -1,0 +1,15 @@
+Feature,Group,Transform,F,partial_eta2,resid_W,df1,df2,p_FDR
+intensity_mean_mean,intensity,log,247.7,0.605,0.993,28,4521,0
+total_cell_area_fraction,density,sqrt,105.8,0.393,0.974,28,4580,0
+cell_density_per_mm2,density,log,79.9,0.33,0.992,28,4544,0
+log_area_sd,size,log,76.4,0.32,0.994,28,4536,0
+intensity_std_mean,intensity,log,75.2,0.316,0.985,28,4549,0
+nn_dist_mean_μm,spatial,inverse,69.6,0.3,0.994,28,4553,0
+eccentricity_mean,shape,log,60.8,0.274,0.979,28,4509,1.24606879420078e-287
+area_skew,size,sqrt,59.5,0.269,0.988,28,4530,5.74243595385384e-282
+clark_evans_R,spatial,inverse,57.3,0.26,0.932,28,4568,1.19437254606466e-272
+solidity_mean,shape,log,48.2,0.231,0.963,28,4488,4.29233963248441e-231
+area_median_μm2,size,log,44.9,0.216,0.993,28,4557,2.75875606503771e-216
+feret_max_mean_μm,size,log,44.3,0.214,0.994,28,4551,9.63010536564613e-214
+voronoi_area_cv,spatial,log,36.2,0.182,0.995,28,4550,3.89131442271651e-175
+circularity_mean,shape,log,32.4,0.167,0.989,28,4531,1.80649089539957e-156

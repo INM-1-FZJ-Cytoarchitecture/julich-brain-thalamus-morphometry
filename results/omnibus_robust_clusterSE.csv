@@ -1,0 +1,15 @@
+feature,F_robust,df2_clusters,p_robust_clusterSE
+area_median_um2,13.552044472083,426,0
+log_area_sd,54.9091657909724,426,0
+feret_max_mean_um,14.2842292729136,426,0
+area_skew,47.5027383836511,426,0
+circularity_mean,10.9740218740545,426,0
+eccentricity_mean,25.61563700119,426,0
+solidity_mean,23.5320262067716,426,0
+cell_density_per_mm2,33.9574593971316,426,0
+total_cell_area_fraction,57.4154978349699,426,0
+intensity_mean_mean,86.3378134675463,426,0
+intensity_std_mean,14.7170178201482,426,0
+nn_dist_mean_um,24.8499940344432,426,0
+clark_evans_R,34.0583291173913,426,0
+voronoi_area_cv,34.2148371464566,426,0

@@ -1,0 +1,30 @@
+order,abbreviation,name,group
+1,AD,anterodorsal nucleus,Anterior
+2,AM,anteromedial nucleus,Anterior
+3,AV,anteroventral nucleus,Anterior
+4,LD,lateral dorsal nucleus,Anterior
+5,MD,mediodorsal nucleus,Medial
+6,MV,medioventral (reuniens) nucleus,Medial
+7,LP,lateral posterior nucleus,Posterior
+8,PuA,anterior pulvinar,Posterior
+9,PuI,inferior pulvinar,Posterior
+10,PuL,lateral pulvinar,Posterior
+11,PuM,medial pulvinar,Posterior
+12,VA,ventral anterior nucleus,Lateral
+13,VAmc,magnocellular ventral anterior nucleus,Lateral
+14,VIM,ventral intermediate nucleus,Lateral
+15,VLP,ventral lateral posterior nucleus,Lateral
+16,VLa,ventral lateral anterior nucleus,Lateral
+17,VM,ventral medial nucleus,Lateral
+18,VPL,ventral posterior lateral nucleus,Lateral
+19,VPM,ventral posterior medial nucleus,Lateral
+20,VPMpc,parvocellular ventral posterior medial nucleus,Lateral
+21,VPi,ventral posterior inferior nucleus,Lateral
+22,CeM,central medial nucleus,Intralaminar
+23,CL,central lateral nucleus,Intralaminar
+24,CM,centromedian nucleus,Intralaminar
+25,ILvp,"intralaminar ventral posterior complex (suprageniculate, limitans and posterior nuclei)",Intralaminar
+26,Pf,parafascicular nucleus,Intralaminar
+27,sPf,subparafascicular nucleus,External medullary lamina
+28,Rt,reticular nucleus,Prethalamus
+29,ZI,zona incerta,Prethalamus

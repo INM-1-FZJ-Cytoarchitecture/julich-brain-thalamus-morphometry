@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the article below."
+title: "Quantitative cytoarchitecture of the human thalamus – analysis code"
+type: software
+authors:
+  - family-names: Bludau
+    given-names: Sebastian
+    affiliation: "Institute of Neuroscience and Medicine (INM-1), Forschungszentrum Jülich"
+  - family-names: Mohlberg
+    given-names: Hartmut
+    affiliation: "Institute of Neuroscience and Medicine (INM-1), Forschungszentrum Jülich"
+repository-code: "https://github.com/INM-1-FZJ-Cytoarchitecture/julich-brain-thalamus-morphometry"
+license: Apache-2.0
+keywords:
+  - thalamus
+  - cytoarchitecture
+  - Julich-Brain
+  - morphometry
+  - linear mixed model
+  - PERMANOVA
+preferred-citation:
+  type: article
+  title: "Three-dimensional probabilistic maps and quantitative cytoarchitecture of the human thalamus"
+  journal: "Neuron"
+  status: submitted
+  authors:
+    - family-names: Uylings
+      given-names: "Harry B.M."
+    - family-names: Bludau
+      given-names: Sebastian
+    - family-names: Devakuruparan
+      given-names: Saruka
+    - family-names: Smeets
+      given-names: "Wilhelmus J.A.J."
+    - family-names: Brandstetter
+      given-names: Andrea
+    - family-names: Mohlberg
+      given-names: Hartmut
+    - family-names: Amunts
+      given-names: Katrin
